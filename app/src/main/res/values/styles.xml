@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Codex Pocket</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#121117</item>
+        <item name="android:colorAccent">#C9F4A0</item>
+        <item name="android:statusBarColor">#121117</item>
+        <item name="android:navigationBarColor">#121117</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>
